@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-This project is a **Digital Twin of an Industrial Pump System** built using Python and Streamlit.
+This project is a **Digital Twin of an Industrial Pump System** built using Python and Streamlit.but here I have used a synthetic generate data.
 It simulates real-time monitoring of pump parameters such as:
 
 * Temperature
